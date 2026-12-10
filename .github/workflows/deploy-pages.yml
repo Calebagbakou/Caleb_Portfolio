@@ -32,7 +32,12 @@ jobs:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
       - name: Add GitHub Pages SPA fallback
-        run: cp dist/index.html dist/404.html
+        run: |
+          cp dist/index.html dist/404.html
+          mkdir -p dist/portfolio_creatif
+          cp dist/index.html dist/portfolio_creatif/index.html
+          cp dist/index.html dist/portfolio_creatif/404.html
+          touch dist/.nojekyll
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
