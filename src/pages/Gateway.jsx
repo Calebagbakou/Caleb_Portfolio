@@ -75,7 +75,7 @@ export default function Gateway() {
 
         <nav className="gw-grid" aria-label="Découvrir Caleb Creative">
           {/* 01 — Portfolio */}
-          <Link className="gw-card gw-card--portfolio" to="/portfolio">
+          <Link className="gw-card gw-card--portfolio" to="/portfolio_creatif">
             <span className="gw-card-top">
               <span className="gw-index">01</span>
               <span className="gw-tag">Création visuelle</span>

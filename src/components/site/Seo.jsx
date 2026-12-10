@@ -70,10 +70,10 @@ export default function Seo({
     } : {
       '@context': 'https://schema.org',
       '@type': 'Person',
-      '@id': `${SITE_URL}/portfolio#person`,
+      '@id': `${SITE_URL}/portfolio_creatif#person`,
       name: 'Caleb Jesugnon Agbakou',
       alternateName: ['Jesugnon Caleb AGBAKOU', 'Caleb Creative'],
-      url: `${SITE_URL}/portfolio`,
+      url: `${SITE_URL}/portfolio_creatif`,
       image: {
         '@type': 'ImageObject',
         url: SOCIAL_IMAGE,

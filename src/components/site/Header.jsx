@@ -47,7 +47,7 @@ export default function Header() {
   const { isProfessional, togglePresentation } = usePresentation();
   const { pathname } = useLocation();
   const isGateway = pathname === '/';
-  const isHome = pathname === '/portfolio';
+  const isHome = pathname === '/portfolio_creatif';
   const [logoUrl, clearLogoUrl] = useSiteLogo();
   const [theme, setTheme] = useState(() => {
     const saved = window.localStorage.getItem('caleb-theme');
@@ -219,7 +219,7 @@ export default function Header() {
                 <Link
                   key={link.href}
                   className={isHome && activeSection === link.href ? 'active' : ''}
-                  to={isHome ? link.href : `/portfolio/${link.href}`}
+                  to={isHome ? link.href : `/portfolio_creatif/${link.href}`}
                   onClick={() => setMenuOpen(false)}
                 >
                   <span>{link.label}</span>
@@ -234,7 +234,7 @@ export default function Header() {
           <div className="nav-foot">
             <span className="footer-note">Abomey, Bénin</span>
             <Link
-              to={isHome ? '#contact' : '/portfolio/#contact'}
+              to={isHome ? '#contact' : '/portfolio_creatif/#contact'}
               onClick={() => setMenuOpen(false)}
               className="btn btn-ghost"
               style={{ maxWidth: 180, padding: '11px 16px', fontSize: 13 }}

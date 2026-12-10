@@ -44,7 +44,13 @@ const SmmLayout = lazy(() => import('./layouts/SmmLayout'));
 
 function LegacyProjectRedirect() {
   const { slug } = useParams();
-  return <Navigate to={`/portfolio/projet/${slug}`} replace />;
+  return <Navigate to={`/portfolio_creatif/projet/${slug}`} replace />;
+}
+
+function LegacyPortfolioRedirect() {
+  const { pathname, search, hash } = useLocation();
+  const destination = pathname.replace(/^\/portfolio(?=\/|$)/, '/portfolio_creatif');
+  return <Navigate to={`${destination}${search}${hash}`} replace />;
 }
 
 function SmmHomeRedirect() {
@@ -80,12 +86,14 @@ export default function App() {
       {/* ================= SITE PUBLIC ================= */}
       <Route element={<PublicLayout />}>
         <Route path="/" element={<Gateway />} />
-        <Route path="/portfolio" element={<Home />} />
-        <Route path="/portfolio/projet/:slug" element={<ProjectDetail />} />
-        <Route path="/portfolio/confidentialite" element={<Legal pageKey="privacy" />} />
-        <Route path="/portfolio/conditions" element={<Legal pageKey="terms" />} />
-        <Route path="/portfolio/mentions-legales" element={<Legal pageKey="notices" />} />
+        <Route path="/portfolio_creatif" element={<Home />} />
+        <Route path="/portfolio_creatif/projet/:slug" element={<ProjectDetail />} />
+        <Route path="/portfolio_creatif/confidentialite" element={<Legal pageKey="privacy" />} />
+        <Route path="/portfolio_creatif/conditions" element={<Legal pageKey="terms" />} />
+        <Route path="/portfolio_creatif/mentions-legales" element={<Legal pageKey="notices" />} />
       </Route>
+      <Route path="/portfolio" element={<LegacyPortfolioRedirect />} />
+      <Route path="/portfolio/*" element={<LegacyPortfolioRedirect />} />
       <Route element={<SmmLayout />}>
         <Route path="/smm/connexion" element={<SmmAuth />} />
         <Route path="/smm" element={<SmmHomeRedirect />} />
@@ -95,9 +103,9 @@ export default function App() {
         <Route path="/smm/parrainage" element={<BuyerAuthGate><SmmPanel /></BuyerAuthGate>} />
       </Route>
       <Route path="/projet/:slug" element={<LegacyProjectRedirect />} />
-      <Route path="/confidentialite" element={<Navigate to="/portfolio/confidentialite" replace />} />
-      <Route path="/conditions" element={<Navigate to="/portfolio/conditions" replace />} />
-      <Route path="/mentions-legales" element={<Navigate to="/portfolio/mentions-legales" replace />} />
+      <Route path="/confidentialite" element={<Navigate to="/portfolio_creatif/confidentialite" replace />} />
+      <Route path="/conditions" element={<Navigate to="/portfolio_creatif/conditions" replace />} />
+      <Route path="/mentions-legales" element={<Navigate to="/portfolio_creatif/mentions-legales" replace />} />
 
       {/* ================= BOUTIQUE ================= */}
       <Route element={<ShopLayout showFullNav showMobileButton />}>

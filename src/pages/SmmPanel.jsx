@@ -105,7 +105,7 @@ function SmmNavigation({ activeScreen, moreMenuRef, balance, navigate }) {
     { label: 'Commandes', to: '/smm/commandes', icon: 'orders' },
     { label: 'Parrainage', to: '/smm/parrainage', icon: 'social' },
     { label: 'Ajouter des fonds', to: '/smm/portefeuille', icon: 'wallet' },
-    { label: 'Contactez-nous', to: '/portfolio/#contact', icon: 'social' },
+    { label: 'Contactez-nous', to: '/portfolio_creatif/#contact', icon: 'social' },
   ];
 
   return (

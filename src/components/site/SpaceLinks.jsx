@@ -3,7 +3,7 @@ import './SpaceLinks.css';
 
 const SPACES = [
   { path: '/', label: 'Accueil Caleb Creative' },
-  { path: '/portfolio', label: 'Portfolio' },
+  { path: '/portfolio_creatif', label: 'Portfolio créatif' },
   { path: '/boutique', label: 'Boutique' },
   { path: '/smm', label: 'Panel social' },
 ];

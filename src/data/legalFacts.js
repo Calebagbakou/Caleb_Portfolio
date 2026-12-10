@@ -19,9 +19,9 @@ export const legalFacts = Object.freeze({
     locationHref: 'https://www.google.com/maps/search/Abomey+B%C3%A9nin',
   }),
   legalRoutes: Object.freeze({
-    privacy: '/portfolio/confidentialite',
-    terms: '/portfolio/conditions',
-    notices: '/portfolio/mentions-legales',
+    privacy: '/portfolio_creatif/confidentialite',
+    terms: '/portfolio_creatif/conditions',
+    notices: '/portfolio_creatif/mentions-legales',
   }),
   legalNotice: Object.freeze({
     contact: 'En envoyant ce formulaire, vous reconnaissez avoir pris connaissance de la',

@@ -19,7 +19,7 @@ export default function Home() {
 
   return (
     <>
-      <Seo path="/portfolio" />
+      <Seo path="/portfolio_creatif" />
       {!isProfessional && <ParticleField />}
       <Hero />
       <Stats />

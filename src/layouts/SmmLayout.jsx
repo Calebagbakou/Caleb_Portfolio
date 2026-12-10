@@ -91,7 +91,7 @@ export default function SmmLayout() {
       <div className="smm-sidebar-support">
         <strong>Besoin d'aide ?</strong>
         <p>Notre support est disponible pour vous accompagner.</p>
-        <Link to="/portfolio/#contact">Contacter le support</Link>
+        <Link to="/portfolio_creatif/#contact">Contacter le support</Link>
       </div>
     </div>
   );
